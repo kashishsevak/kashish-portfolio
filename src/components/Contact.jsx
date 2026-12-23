@@ -5,7 +5,7 @@ import "./Contact.css";
 // Update the values below with real contact details.
 const CONTACT_EMAIL = "kashishsvk2603@gmail.com";
 const GITHUB_URL = "https://github.com/kashishsevak";
-const LINKEDIN_URL = "https://linkedin.com/in/kashish-sevak";
+const LINKEDIN_URL = "https://www.linkedin.com/in/kashish-sevak-7a8a36414/";
 
 export default function Contact() {
   const [ref, visible] = useReveal();
