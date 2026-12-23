@@ -85,8 +85,8 @@ export default function About() {
               </a>
             </div>
             <a
-              href="/resume/Kashish_resume.pdf"
-              download="Kashish_resume.pdf"
+              href="/resume/kashish_resume.pdf"
+              download="kashish_resume.pdf"
               className="btn btn-ghost about__resume-btn"
             >
               <DownloadIcon width={16} height={16} /> Download Resume
