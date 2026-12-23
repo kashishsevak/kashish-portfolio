@@ -73,7 +73,7 @@ export default function About() {
                 <GitHubIcon width={17} height={17} />
               </a>
               <a
-                href="https://linkedin.com/in/kashish-sevak"
+                href="https://www.linkedin.com/in/kashish-sevak-7a8a36414/"
                 target="_blank"
                 rel="noreferrer"
                 aria-label="LinkedIn profile"
